@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-18",
+  "guncellendi": "2026-12-19",
   "kaynak": "AiPilot fiyat listesi",
   "not": "Otomatik üretildi. Şarj: sarjharitasi.tr güncel şarj ücretleri (işletmeci TL/kWh, KDV dahil). Yakıt: Opet il bazlı pompa fiyatı ortancası (TL/L).",
   "sarj": [
@@ -19,25 +19,25 @@
       "ad": "ZES",
       "ac": 10.99,
       "dc": 16.49,
-      "kontrol": "17 Aralık 2026 08:15:10"
+      "kontrol": "18 Aralık 2026 17:30:14"
     },
     {
       "ad": "Cavalier",
       "ac": 13.0,
       "dc": 16.0,
-      "kontrol": "17 Aralık 2026 02:15:04"
+      "kontrol": "18 Aralık 2026 11:30:24"
     },
     {
       "ad": "E4 Şarj",
       "ac": 10.99,
       "dc": 15.99,
-      "kontrol": "17 Aralık 2026 13:31:11"
+      "kontrol": "18 Aralık 2026 22:45:04"
     },
     {
       "ad": "Efish",
       "ac": 10.99,
       "dc": 15.99,
-      "kontrol": "17 Aralık 2026 08:00:05"
+      "kontrol": "18 Aralık 2026 17:15:05"
     },
     {
       "ad": "Rönesans Charger",
@@ -55,13 +55,13 @@
       "ad": "Obisarj",
       "ac": 10.99,
       "dc": 15.95,
-      "kontrol": "17 Aralık 2026 09:30:05"
+      "kontrol": "18 Aralık 2026 18:45:16"
     },
     {
       "ad": "Volti NET",
       "ac": 9.99,
       "dc": 15.7,
-      "kontrol": "17 Aralık 2026 23:00:09"
+      "kontrol": "19 Aralık 2026 08:15:06"
     },
     {
       "ad": "Mithra",
@@ -73,19 +73,19 @@
       "ad": "Carbonage",
       "ac": 10.99,
       "dc": 15.49,
-      "kontrol": "17 Aralık 2026 18:15:13"
+      "kontrol": "19 Aralık 2026 03:30:10"
     },
     {
       "ad": "Otojet",
       "ac": 10.99,
       "dc": 15.49,
-      "kontrol": "17 Aralık 2026 06:15:01"
+      "kontrol": "18 Aralık 2026 15:30:06"
     },
     {
       "ad": "Pleco",
       "ac": 11.99,
       "dc": 15.49,
-      "kontrol": "17 Aralık 2026 15:15:06"
+      "kontrol": "19 Aralık 2026 00:30:11"
     },
     {
       "ad": "Tunçmatik",
@@ -97,37 +97,37 @@
       "ad": "Q Charge",
       "ac": 9.95,
       "dc": 15.36,
-      "kontrol": "17 Aralık 2026 02:30:04"
+      "kontrol": "18 Aralık 2026 11:45:05"
     },
     {
       "ad": "Arsima",
       "ac": 13.99,
       "dc": 14.99,
-      "kontrol": "17 Aralık 2026 10:45:15"
+      "kontrol": "18 Aralık 2026 20:00:12"
     },
     {
       "ad": "ŞarjTak",
       "ac": 10.99,
       "dc": 14.99,
-      "kontrol": "18 Aralık 2026 00:00:01"
+      "kontrol": "19 Aralık 2026 09:15:01"
     },
     {
       "ad": "Fixcharge",
       "ac": 9.98,
       "dc": 14.98,
-      "kontrol": "17 Aralık 2026 20:45:11"
+      "kontrol": "19 Aralık 2026 06:00:04"
     },
     {
       "ad": "Köfteci Yusuf",
       "ac": 9.95,
       "dc": 14.98,
-      "kontrol": "17 Aralık 2026 13:15:06"
+      "kontrol": "18 Aralık 2026 22:30:06"
     },
     {
       "ad": "Pilstop",
       "ac": 9.95,
       "dc": 14.98,
-      "kontrol": "18 Aralık 2026 00:15:06"
+      "kontrol": "19 Aralık 2026 09:30:06"
     },
     {
       "ad": "Teknus",
@@ -139,24 +139,24 @@
       "ad": "Trugo",
       "ac": 9.95,
       "dc": 14.98,
-      "kontrol": "17 Aralık 2026 17:00:06"
+      "kontrol": "19 Aralık 2026 02:15:06"
     },
     {
       "ad": "AOS Technology",
       "ac": 10.9,
       "dc": 14.9,
-      "kontrol": "17 Aralık 2026 11:30:12"
+      "kontrol": "18 Aralık 2026 20:45:11"
     },
     {
       "ad": "D-Charge",
       "ac": 10.9,
       "dc": 14.9,
-      "kontrol": "17 Aralık 2026 13:00:06"
+      "kontrol": "18 Aralık 2026 22:15:06"
     },
     {
       "ad": "EnYakıt",
       "dc": 14.9,
-      "kontrol": "17 Aralık 2026 19:15:13"
+      "kontrol": "19 Aralık 2026 04:30:06"
     },
     {
       "ad": "Eşarj",
@@ -168,7 +168,7 @@
       "ad": "Varr",
       "ac": 9.9,
       "dc": 14.9,
-      "kontrol": "17 Aralık 2026 17:45:13"
+      "kontrol": "19 Aralık 2026 03:00:06"
     },
     {
       "ad": "Sunlight",
@@ -180,13 +180,13 @@
       "ad": "Ekoşarj",
       "ac": 10.49,
       "dc": 14.49,
-      "kontrol": "17 Aralık 2026 03:00:07"
+      "kontrol": "18 Aralık 2026 12:15:09"
     },
     {
       "ad": "Ovolt",
       "ac": 9.99,
       "dc": 14.49,
-      "kontrol": "17 Aralık 2026 15:00:03"
+      "kontrol": "19 Aralık 2026 00:15:03"
     },
     {
       "ad": "WAT Mobilite",
@@ -216,37 +216,37 @@
       "ad": "Beefull",
       "ac": 9.9,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 12:00:10"
+      "kontrol": "18 Aralık 2026 21:15:11"
     },
     {
       "ad": "Doğuş Dijital Enerji",
       "ac": 11.19,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 05:45:05"
+      "kontrol": "18 Aralık 2026 15:00:05"
     },
     {
       "ad": "Gel Dol",
       "ac": 11.99,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 21:30:09"
+      "kontrol": "19 Aralık 2026 06:45:07"
     },
     {
       "ad": "MKS Şarj",
       "ac": 9.49,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 14:00:06"
+      "kontrol": "18 Aralık 2026 23:15:05"
     },
     {
       "ad": "Otowatt",
       "ac": 10.99,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 07:15:05"
+      "kontrol": "18 Aralık 2026 16:30:21"
     },
     {
       "ad": "Rst ChargePoint",
       "ac": 5.9,
       "dc": 13.99,
-      "kontrol": "17 Aralık 2026 15:45:11"
+      "kontrol": "19 Aralık 2026 01:00:05"
     },
     {
       "ad": "Şarjon",
@@ -270,13 +270,13 @@
       "ad": "Öniz Şarj",
       "ac": 9.9,
       "dc": 13.95,
-      "kontrol": "17 Aralık 2026 14:30:16"
+      "kontrol": "18 Aralık 2026 23:45:04"
     },
     {
       "ad": "Asplus",
       "ac": 9.49,
       "dc": 13.9,
-      "kontrol": "17 Aralık 2026 12:30:14"
+      "kontrol": "18 Aralık 2026 21:45:49"
     },
     {
       "ad": "B-Force",
@@ -288,7 +288,7 @@
       "ad": "Geta Charge",
       "ac": 9.9,
       "dc": 13.9,
-      "kontrol": "17 Aralık 2026 20:30:20"
+      "kontrol": "19 Aralık 2026 05:45:04"
     },
     {
       "ad": "MYZ Co Charge",
@@ -300,13 +300,13 @@
       "ad": "Neva Şarj",
       "ac": 9.9,
       "dc": 13.9,
-      "kontrol": "17 Aralık 2026 09:15:20"
+      "kontrol": "18 Aralık 2026 18:30:06"
     },
     {
       "ad": "Otopriz",
       "ac": 9.9,
       "dc": 13.9,
-      "kontrol": "17 Aralık 2026 14:45:11"
+      "kontrol": "19 Aralık 2026 00:00:06"
     },
     {
       "ad": "Voltrun",
@@ -318,7 +318,7 @@
       "ad": "Odeon Şarj",
       "ac": 10.89,
       "dc": 13.89,
-      "kontrol": "17 Aralık 2026 04:00:04"
+      "kontrol": "18 Aralık 2026 13:15:37"
     },
     {
       "ad": "Acropol",
@@ -330,13 +330,13 @@
       "ad": "EVC Charge",
       "ac": 9.79,
       "dc": 13.79,
-      "kontrol": "17 Aralık 2026 04:30:08"
+      "kontrol": "18 Aralık 2026 13:45:10"
     },
     {
       "ad": "Royal Chargers",
       "ac": 9.9,
       "dc": 13.75,
-      "kontrol": "17 Aralık 2026 02:00:06"
+      "kontrol": "18 Aralık 2026 11:15:39"
     },
     {
       "ad": "Gio EV",
@@ -354,31 +354,31 @@
       "ad": "Best Charge",
       "ac": 8.6,
       "dc": 13.69,
-      "kontrol": "17 Aralık 2026 03:30:03"
+      "kontrol": "18 Aralık 2026 12:45:06"
     },
     {
       "ad": "Wattreise",
       "ac": 10.49,
       "dc": 13.64,
-      "kontrol": "17 Aralık 2026 23:30:08"
+      "kontrol": "19 Aralık 2026 08:45:11"
     },
     {
       "ad": "E-mod",
       "ac": 11.11,
       "dc": 13.61,
-      "kontrol": "17 Aralık 2026 07:45:11"
+      "kontrol": "18 Aralık 2026 17:00:08"
     },
     {
       "ad": "MyPower",
       "ac": 11.5,
       "dc": 13.6,
-      "kontrol": "18 Aralık 2026 00:45:05"
+      "kontrol": "19 Aralık 2026 10:00:04"
     },
     {
       "ad": "OnCharge",
       "ac": 9.99,
       "dc": 13.5,
-      "kontrol": "18 Aralık 2026 01:00:04"
+      "kontrol": "19 Aralık 2026 10:15:05"
     },
     {
       "ad": "RHG",
@@ -390,37 +390,37 @@
       "ad": "TR Charge",
       "ac": 9.9,
       "dc": 13.5,
-      "kontrol": "17 Aralık 2026 16:45:13"
+      "kontrol": "19 Aralık 2026 02:00:05"
     },
     {
       "ad": "Charging Vehicles CV",
       "ac": 9.99,
       "dc": 13.49,
-      "kontrol": "17 Aralık 2026 02:45:06"
+      "kontrol": "18 Aralık 2026 12:00:07"
     },
     {
       "ad": "İ-Şarj",
       "ac": 9.98,
       "dc": 13.49,
-      "kontrol": "17 Aralık 2026 21:45:04"
+      "kontrol": "19 Aralık 2026 07:00:08"
     },
     {
       "ad": "Lumicle",
       "ac": 9.99,
       "dc": 13.49,
-      "kontrol": "17 Aralık 2026 10:15:13"
+      "kontrol": "18 Aralık 2026 19:30:05"
     },
     {
       "ad": "Mercury Şarj",
       "ac": 10.99,
       "dc": 13.49,
-      "kontrol": "17 Aralık 2026 13:45:11"
+      "kontrol": "18 Aralık 2026 23:00:10"
     },
     {
       "ad": "Multiforce",
       "ac": 10.5,
       "dc": 13.49,
-      "kontrol": "17 Aralık 2026 23:45:01"
+      "kontrol": "19 Aralık 2026 09:00:02"
     },
     {
       "ad": "ŞARJLAN",
@@ -432,19 +432,19 @@
       "ad": "Tora Şarj",
       "ac": 9.99,
       "dc": 13.49,
-      "kontrol": "18 Aralık 2026 00:30:07"
+      "kontrol": "19 Aralık 2026 09:45:06"
     },
     {
       "ad": "Wattarya",
       "ac": 9.95,
       "dc": 13.45,
-      "kontrol": "17 Aralık 2026 22:30:05"
+      "kontrol": "19 Aralık 2026 07:45:09"
     },
     {
       "ad": "Adze",
       "ac": 9.4,
       "dc": 13.4,
-      "kontrol": "17 Aralık 2026 11:00:01"
+      "kontrol": "18 Aralık 2026 20:15:01"
     },
     {
       "ad": "Toger",
@@ -456,7 +456,7 @@
       "ad": "KES Şarj",
       "ac": 11.0,
       "dc": 13.0,
-      "kontrol": "17 Aralık 2026 09:45:05"
+      "kontrol": "18 Aralık 2026 19:00:08"
     },
     {
       "ad": "MyCharge",
@@ -473,19 +473,19 @@
       "ad": "Çelikler Enerji",
       "ac": 9.99,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 12:45:16"
+      "kontrol": "18 Aralık 2026 22:00:12"
     },
     {
       "ad": "Clixolar",
       "ac": 9.49,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 05:30:03"
+      "kontrol": "18 Aralık 2026 14:45:04"
     },
     {
       "ad": "Ecojet",
       "ac": 9.99,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 18:45:20"
+      "kontrol": "19 Aralık 2026 04:00:04"
     },
     {
       "ad": "Hızzlan",
@@ -497,25 +497,25 @@
       "ad": "Onlife",
       "ac": 9.99,
       "dc": 12.99,
-      "kontrol": "18 Aralık 2026 01:15:07"
+      "kontrol": "19 Aralık 2026 10:30:06"
     },
     {
       "ad": "Otoşarj",
       "ac": 8.49,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 06:45:07"
+      "kontrol": "18 Aralık 2026 16:00:09"
     },
     {
       "ad": "Plug&drive",
       "ac": 9.99,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 04:15:07"
+      "kontrol": "18 Aralık 2026 13:30:06"
     },
     {
       "ad": "ŞarjStop",
       "ac": 9.99,
       "dc": 12.99,
-      "kontrol": "17 Aralık 2026 10:00:10"
+      "kontrol": "18 Aralık 2026 19:15:12"
     },
     {
       "ad": "Tripy",
@@ -527,13 +527,13 @@
       "ad": "Bladeco",
       "ac": 9.98,
       "dc": 12.98,
-      "kontrol": "17 Aralık 2026 11:15:24"
+      "kontrol": "18 Aralık 2026 20:30:03"
     },
     {
       "ad": "KRN Enerji",
       "ac": 9.98,
       "dc": 12.98,
-      "kontrol": "17 Aralık 2026 22:15:16"
+      "kontrol": "19 Aralık 2026 07:30:05"
     },
     {
       "ad": "Spectrum",
@@ -545,7 +545,7 @@
       "ad": "Arcona",
       "ac": 9.9,
       "dc": 12.95,
-      "kontrol": "17 Aralık 2026 12:15:06"
+      "kontrol": "18 Aralık 2026 21:30:05"
     },
     {
       "ad": "Aktif Şarj",
@@ -563,7 +563,7 @@
       "ad": "Meis",
       "ac": 9.5,
       "dc": 12.9,
-      "kontrol": "17 Aralık 2026 10:30:10"
+      "kontrol": "18 Aralık 2026 19:45:04"
     },
     {
       "ad": "PowerPay",
@@ -587,25 +587,25 @@
       "ad": "Sepaş",
       "ac": 9.9,
       "dc": 12.9,
-      "kontrol": "17 Aralık 2026 16:15:15"
+      "kontrol": "19 Aralık 2026 01:30:04"
     },
     {
       "ad": "TEDY",
       "ac": 9.9,
       "dc": 12.9,
-      "kontrol": "17 Aralık 2026 09:00:06"
+      "kontrol": "18 Aralık 2026 18:15:05"
     },
     {
       "ad": "U-Şarj",
       "ac": 9.95,
       "dc": 12.9,
-      "kontrol": "17 Aralık 2026 17:30:12"
+      "kontrol": "19 Aralık 2026 02:45:11"
     },
     {
       "ad": "Vilampo",
       "ac": 10.39,
       "dc": 12.89,
-      "kontrol": "17 Aralık 2026 23:15:04"
+      "kontrol": "19 Aralık 2026 08:30:03"
     },
     {
       "ad": "EKA Enerji",
@@ -623,19 +623,19 @@
       "ad": "EPSİS",
       "ac": 9.9,
       "dc": 12.5,
-      "kontrol": "17 Aralık 2026 19:45:08"
+      "kontrol": "19 Aralık 2026 05:00:07"
     },
     {
       "ad": "Miggo",
       "ac": 9.5,
       "dc": 12.5,
-      "kontrol": "17 Aralık 2026 07:30:05"
+      "kontrol": "18 Aralık 2026 16:45:26"
     },
     {
       "ad": "Minus Energy",
       "ac": 9.2,
       "dc": 12.5,
-      "kontrol": "17 Aralık 2026 14:15:16"
+      "kontrol": "18 Aralık 2026 23:30:16"
     },
     {
       "ad": "Monokon",
@@ -647,7 +647,7 @@
       "ad": "ŞarjMatik",
       "ac": 9.99,
       "dc": 12.5,
-      "kontrol": "17 Aralık 2026 16:00:18"
+      "kontrol": "19 Aralık 2026 01:15:05"
     },
     {
       "ad": "360° Enerji",
@@ -659,19 +659,19 @@
       "ad": "Autovolt",
       "ac": 9.99,
       "dc": 12.49,
-      "kontrol": "17 Aralık 2026 11:45:06"
+      "kontrol": "18 Aralık 2026 21:00:05"
     },
     {
       "ad": "ECON",
       "ac": 9.99,
       "dc": 12.49,
-      "kontrol": "17 Aralık 2026 05:00:05"
+      "kontrol": "18 Aralık 2026 14:15:05"
     },
     {
       "ad": "Fast-Go",
       "ac": 9.49,
       "dc": 12.49,
-      "kontrol": "17 Aralık 2026 20:15:19"
+      "kontrol": "19 Aralık 2026 05:30:05"
     },
     {
       "ad": "Green Şarj",
@@ -689,7 +689,7 @@
       "ad": "Verdepunto",
       "ac": 9.49,
       "dc": 12.49,
-      "kontrol": "17 Aralık 2026 05:15:05"
+      "kontrol": "18 Aralık 2026 14:30:21"
     },
     {
       "ad": "ŞarjPark",
@@ -701,61 +701,61 @@
       "ad": "Voltgo",
       "ac": 9.5,
       "dc": 12.4,
-      "kontrol": "17 Aralık 2026 22:45:06"
+      "kontrol": "19 Aralık 2026 08:00:03"
     },
     {
       "ad": "Bölgem Mobilite",
       "ac": 9.59,
       "dc": 12.39,
-      "kontrol": "17 Aralık 2026 07:00:08"
+      "kontrol": "18 Aralık 2026 16:15:09"
     },
     {
       "ad": "Spark",
       "ac": 8.99,
       "dc": 12.39,
-      "kontrol": "17 Aralık 2026 16:30:19"
+      "kontrol": "19 Aralık 2026 01:45:12"
     },
     {
       "ad": "FZY Energy",
       "ac": 9.9,
       "dc": 12.3,
-      "kontrol": "17 Aralık 2026 20:00:03"
+      "kontrol": "19 Aralık 2026 05:15:05"
     },
     {
       "ad": "Turuncu Şarj",
       "ac": 9.49,
       "dc": 12.0,
-      "kontrol": "17 Aralık 2026 17:15:29"
+      "kontrol": "19 Aralık 2026 02:30:06"
     },
     {
       "ad": "Vizyoneks",
       "ac": 8.0,
       "dc": 12.0,
-      "kontrol": "17 Aralık 2026 18:00:16"
+      "kontrol": "19 Aralık 2026 03:15:16"
     },
     {
       "ad": "Zeplin Enerji",
       "ac": 9.5,
       "dc": 12.0,
-      "kontrol": "17 Aralık 2026 18:30:06"
+      "kontrol": "19 Aralık 2026 03:45:05"
     },
     {
       "ad": "e-POwer",
       "ac": 8.99,
       "dc": 11.99,
-      "kontrol": "17 Aralık 2026 08:45:07"
+      "kontrol": "18 Aralık 2026 18:00:15"
     },
     {
       "ad": "GSM Charge",
       "ac": 9.99,
       "dc": 11.99,
-      "kontrol": "17 Aralık 2026 21:15:06"
+      "kontrol": "19 Aralık 2026 06:30:05"
     },
     {
       "ad": "Sky World",
       "ac": 9.49,
       "dc": 11.99,
-      "kontrol": "17 Aralık 2026 04:45:08"
+      "kontrol": "18 Aralık 2026 14:00:12"
     },
     {
       "ad": "Solargize",
@@ -773,25 +773,25 @@
       "ad": "Ecobox",
       "ac": 9.29,
       "dc": 11.9,
-      "kontrol": "17 Aralık 2026 19:00:02"
+      "kontrol": "19 Aralık 2026 04:15:03"
     },
     {
       "ad": "Green Science",
       "ac": 8.9,
       "dc": 11.9,
-      "kontrol": "17 Aralık 2026 21:00:05"
+      "kontrol": "19 Aralık 2026 06:15:05"
     },
     {
       "ad": "Qopuz Energy",
       "ac": 9.76,
       "dc": 11.9,
-      "kontrol": "17 Aralık 2026 03:15:03"
+      "kontrol": "18 Aralık 2026 12:30:05"
     },
     {
       "ad": "Türk Şarj",
       "ac": 9.4,
       "dc": 11.8,
-      "kontrol": "17 Aralık 2026 06:00:06"
+      "kontrol": "18 Aralık 2026 15:15:05"
     },
     {
       "ad": "Promaster",
@@ -815,7 +815,7 @@
       "ad": "Electrise",
       "ac": 8.5,
       "dc": 11.0,
-      "kontrol": "17 Aralık 2026 08:30:16"
+      "kontrol": "18 Aralık 2026 17:45:08"
     },
     {
       "ad": "AVRUPA ŞARJ",
@@ -833,13 +833,13 @@
       "ad": "ERC Charge",
       "ac": 8.9,
       "dc": 10.9,
-      "kontrol": "17 Aralık 2026 06:30:10"
+      "kontrol": "18 Aralık 2026 15:45:13"
     },
     {
       "ad": "Powerşarj",
       "ac": 9.9,
       "dc": 10.9,
-      "kontrol": "17 Aralık 2026 15:30:14"
+      "kontrol": "19 Aralık 2026 00:45:05"
     },
     {
       "ad": "MEG",
@@ -857,7 +857,7 @@
       "ad": "Elaris",
       "ac": 9.49,
       "dc": 10.0,
-      "kontrol": "17 Aralık 2026 19:30:13"
+      "kontrol": "19 Aralık 2026 04:45:05"
     },
     {
       "ad": "Swapp",
@@ -875,13 +875,13 @@
       "ad": "Porty",
       "ac": 8.4,
       "dc": 9.9,
-      "kontrol": "17 Aralık 2026 01:45:04"
+      "kontrol": "18 Aralık 2026 11:00:04"
     },
     {
       "ad": "G-Charge",
       "ac": 7.8,
       "dc": 9.8,
-      "kontrol": "17 Aralık 2026 22:00:05"
+      "kontrol": "19 Aralık 2026 07:15:05"
     },
     {
       "ad": "CheckPoint",
@@ -893,7 +893,7 @@
       "ad": "Ecomobil",
       "ac": 6.5,
       "dc": 9.0,
-      "kontrol": "17 Aralık 2026 03:45:04"
+      "kontrol": "18 Aralık 2026 13:00:04"
     },
     {
       "ad": "Interdata",
@@ -902,330 +902,5 @@
       "kontrol": "08 Ekim 2026 12:36:35"
     }
   ],
-  "yakit": {
-    "1": {
-      "benzin": 76.78,
-      "motorin": 87.85
-    },
-    "2": {
-      "benzin": 77.13,
-      "motorin": 88.23
-    },
-    "3": {
-      "benzin": 77.06,
-      "motorin": 88.28
-    },
-    "4": {
-      "benzin": 77.51,
-      "motorin": 88.61
-    },
-    "5": {
-      "benzin": 76.55,
-      "motorin": 87.6
-    },
-    "6": {
-      "benzin": 75.95,
-      "motorin": 87.03
-    },
-    "7": {
-      "benzin": 77.21,
-      "motorin": 88.35
-    },
-    "8": {
-      "benzin": 76.85,
-      "motorin": 87.94
-    },
-    "9": {
-      "benzin": 76.45,
-      "motorin": 87.57
-    },
-    "10": {
-      "benzin": 76.54,
-      "motorin": 87.65
-    },
-    "11": {
-      "benzin": 75.92,
-      "motorin": 86.78
-    },
-    "12": {
-      "benzin": 77.51,
-      "motorin": 88.69
-    },
-    "13": {
-      "benzin": 77.57,
-      "motorin": 88.78
-    },
-    "14": {
-      "benzin": 76.04,
-      "motorin": 86.89
-    },
-    "15": {
-      "benzin": 77.0,
-      "motorin": 88.17
-    },
-    "16": {
-      "benzin": 76.03,
-      "motorin": 86.91
-    },
-    "17": {
-      "benzin": 76.6,
-      "motorin": 87.7
-    },
-    "18": {
-      "benzin": 76.36,
-      "motorin": 87.44
-    },
-    "19": {
-      "benzin": 76.55,
-      "motorin": 87.6
-    },
-    "20": {
-      "benzin": 76.71,
-      "motorin": 87.85
-    },
-    "21": {
-      "benzin": 77.42,
-      "motorin": 88.61
-    },
-    "22": {
-      "benzin": 76.08,
-      "motorin": 87.18
-    },
-    "23": {
-      "benzin": 77.6,
-      "motorin": 88.75
-    },
-    "24": {
-      "benzin": 76.96,
-      "motorin": 88.06
-    },
-    "25": {
-      "benzin": 77.01,
-      "motorin": 88.13
-    },
-    "26": {
-      "benzin": 76.23,
-      "motorin": 87.11
-    },
-    "27": {
-      "benzin": 76.93,
-      "motorin": 87.99
-    },
-    "28": {
-      "benzin": 76.75,
-      "motorin": 87.87
-    },
-    "29": {
-      "benzin": 76.72,
-      "motorin": 87.81
-    },
-    "30": {
-      "benzin": 77.62,
-      "motorin": 88.8
-    },
-    "31": {
-      "benzin": 76.68,
-      "motorin": 87.77
-    },
-    "32": {
-      "benzin": 77.06,
-      "motorin": 88.25
-    },
-    "33": {
-      "benzin": 76.78,
-      "motorin": 87.85
-    },
-    "34": {
-      "benzin": 74.79,
-      "motorin": 85.83
-    },
-    "35": {
-      "benzin": 76.23,
-      "motorin": 87.33
-    },
-    "36": {
-      "benzin": 77.02,
-      "motorin": 88.12
-    },
-    "37": {
-      "benzin": 76.65,
-      "motorin": 87.7
-    },
-    "38": {
-      "benzin": 76.95,
-      "motorin": 88.03
-    },
-    "39": {
-      "benzin": 76.06,
-      "motorin": 87.15
-    },
-    "40": {
-      "benzin": 76.29,
-      "motorin": 87.38
-    },
-    "41": {
-      "benzin": 75.4,
-      "motorin": 86.28
-    },
-    "42": {
-      "benzin": 76.97,
-      "motorin": 88.19
-    },
-    "43": {
-      "benzin": 76.91,
-      "motorin": 87.79
-    },
-    "44": {
-      "benzin": 77.12,
-      "motorin": 88.22
-    },
-    "45": {
-      "benzin": 76.31,
-      "motorin": 87.4
-    },
-    "46": {
-      "benzin": 76.91,
-      "motorin": 88.02
-    },
-    "47": {
-      "benzin": 77.43,
-      "motorin": 88.61
-    },
-    "48": {
-      "benzin": 76.72,
-      "motorin": 87.85
-    },
-    "49": {
-      "benzin": 77.56,
-      "motorin": 88.74
-    },
-    "50": {
-      "benzin": 76.85,
-      "motorin": 87.94
-    },
-    "51": {
-      "benzin": 76.78,
-      "motorin": 87.85
-    },
-    "52": {
-      "benzin": 76.56,
-      "motorin": 87.6
-    },
-    "53": {
-      "benzin": 76.71,
-      "motorin": 87.8
-    },
-    "54": {
-      "benzin": 75.71,
-      "motorin": 86.57
-    },
-    "55": {
-      "benzin": 76.54,
-      "motorin": 87.6
-    },
-    "56": {
-      "benzin": 77.47,
-      "motorin": 88.65
-    },
-    "57": {
-      "benzin": 76.6,
-      "motorin": 87.66
-    },
-    "58": {
-      "benzin": 76.96,
-      "motorin": 88.02
-    },
-    "59": {
-      "benzin": 75.67,
-      "motorin": 86.76
-    },
-    "60": {
-      "benzin": 76.6,
-      "motorin": 87.66
-    },
-    "61": {
-      "benzin": 76.69,
-      "motorin": 87.78
-    },
-    "62": {
-      "benzin": 77.54,
-      "motorin": 88.69
-    },
-    "63": {
-      "benzin": 77.11,
-      "motorin": 88.19
-    },
-    "64": {
-      "benzin": 76.72,
-      "motorin": 87.82
-    },
-    "65": {
-      "benzin": 77.53,
-      "motorin": 88.65
-    },
-    "66": {
-      "benzin": 76.64,
-      "motorin": 87.72
-    },
-    "67": {
-      "benzin": 76.22,
-      "motorin": 87.1
-    },
-    "68": {
-      "benzin": 76.86,
-      "motorin": 87.93
-    },
-    "69": {
-      "benzin": 76.72,
-      "motorin": 87.82
-    },
-    "70": {
-      "benzin": 76.83,
-      "motorin": 87.92
-    },
-    "71": {
-      "benzin": 76.25,
-      "motorin": 87.34
-    },
-    "72": {
-      "benzin": 77.42,
-      "motorin": 88.61
-    },
-    "73": {
-      "benzin": 77.54,
-      "motorin": 88.73
-    },
-    "74": {
-      "benzin": 76.27,
-      "motorin": 87.17
-    },
-    "75": {
-      "benzin": 77.02,
-      "motorin": 88.13
-    },
-    "76": {
-      "benzin": 77.49,
-      "motorin": 88.58
-    },
-    "77": {
-      "benzin": 75.67,
-      "motorin": 86.55
-    },
-    "78": {
-      "benzin": 76.28,
-      "motorin": 87.16
-    },
-    "79": {
-      "benzin": 76.65,
-      "motorin": 87.76
-    },
-    "80": {
-      "benzin": 76.66,
-      "motorin": 87.76
-    },
-    "81": {
-      "benzin": 75.87,
-      "motorin": 86.74
-    }
-  }
+  "yakit": {}
 }
